@@ -1,0 +1,33 @@
+# Source documents — kept locally only (private financial PDFs)
+Raw/
+
+# Local working cache
+.cache/
+*.txt
+!Wiki/**/*.txt
+
+# Obsidian local config
+.obsidian/
+
+# Claude Code local config
+.claude/
+
+# Personal clippings
+Clippings/
+
+# Default landing page (template)
+Welcome.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temp
+*.swp
+*~
+.vscode/
+.idea/
+
+# Hidden working files
+.ptba_*.txt
