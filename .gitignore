@@ -1,5 +1,8 @@
 # Source documents — kept locally only (private financial PDFs)
-Raw/
+# Track the folder structure and README, but ignore the actual source files.
+Raw/*
+!Raw/.gitkeep
+!Raw/README.md
 
 # Local working cache
 .cache/
